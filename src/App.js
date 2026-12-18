@@ -14,8 +14,8 @@ const App = () => {
       <HashRouter>
         <NavBar />
         <Routes>
-          <Route exact path="/" element={<Home />} />
-          <Route exact path="/Mission" element={<Mission />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/Mission" element={<Mission />} />
           <Route path="/Officers" element={<Officers />} />
           <Route path="/Scholars" element={<Scholars />} />
         </Routes>
