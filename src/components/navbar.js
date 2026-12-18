@@ -43,9 +43,9 @@ function NavBar() {
                             <a className="nav-link disabled" to="#">Blog (Coming Soon)</a>
                         </li> */}
               <li className="nav-item">
-                <Link className="nav-link" to="mailto:info@upssf.org>
-                  upssfchicago@gmail.com
-                </Link>
+                <a className="nav-link" href="mailto:info@upssf.org">
+                  info@upssf.org
+                </a>
               </li>
             </ul>
           </div>
